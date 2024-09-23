@@ -34,3 +34,6 @@
 
 6. 然后按照提示在浏览器中打开 http://localhost:8900 网址（请使用主流浏览器）。
 
+![Screenshot_2024-09-23_13-07-09](https://github.com/user-attachments/assets/0a307753-553b-4522-b92e-2f0d77fe4ffe)
+
+ 摄像头窗口要点这个 Enable 选框才会打开。
