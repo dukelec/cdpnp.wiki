@@ -14,6 +14,8 @@
 
 `pip install pythoncrc websockets pyserial u-msgpack-python aiohttp opencv-python scipy`
 
+![Screenshot_2024-09-23_13-11-36](https://github.com/user-attachments/assets/3f221a5f-e125-4a4d-97a1-d41befd31498)
+
 
 3. 打开下载好的 cdpnp 目录：
 
