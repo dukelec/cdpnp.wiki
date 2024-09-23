@@ -17,17 +17,20 @@
 
 3. 打开下载好的 cdpnp 目录：
 
-![1](https://github.com/user-attachments/assets/6aa07903-8a2b-4b59-94da-dea5e709721a)
+![Screenshot_2024-09-23_12-57-46](https://github.com/user-attachments/assets/19d21e2b-a7af-4912-8bff-dbc01d125b16)
+
 
 4. 在路径输入框输入 cmd 然后敲回车：
 
-![2](https://github.com/user-attachments/assets/fc4bc6a1-c491-454c-99f2-19b231a4e81e)
+![Screenshot_2024-09-23_12-58-10](https://github.com/user-attachments/assets/a74443a3-17c7-454c-a318-a04cccb4d5b3)
+
 
 5. 在弹出的命令行窗口执行以下命令，然后敲回车：
 
 `python pnp_main.py -d`
 
-![3](https://github.com/user-attachments/assets/0773dd22-cab9-4ef5-a9b3-c9630f886db7)
+![Screenshot_2024-09-23_12-59-26](https://github.com/user-attachments/assets/0c9fd06d-ad3b-4803-ab9f-b873343ea892)
+
 
 6. 然后按照提示在浏览器中打开 http://localhost:8900 网址（请使用主流浏览器）。
 
